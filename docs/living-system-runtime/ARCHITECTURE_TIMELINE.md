@@ -74,3 +74,12 @@ The public repository history begins with architecture and provenance records. I
 4. Add executable runtime modules only after the history layer is stable.
 5. Mirror appropriate public artifacts into the protocol and ledger repositories.
 6. Keep private/security-sensitive material outside the public surface.
+
+
+## Final epoch — Geometric Singularity / Convergence
+
+The Geometric Singularity is designated as the final epoch of GAIA's chronology. It is the terminal convergence objective for the accumulated architecture, not a new beginning, not Genesis, and not Epoch 0. Earlier epochs and branches remain preserved and independently traceable.
+
+The convergence model is contract-first and evidence-gated: preserve history, discover and map branches, define interfaces, verify evidence independently, reconcile conflicts, then converge. See [the final-epoch specification](GEOMETRIC_SINGULARITY_FINAL_EPOCH.md).
+
+This is an architectural designation. The timeline does not claim that all branches have already completed convergence or passed production verification.
