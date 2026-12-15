@@ -70,3 +70,12 @@ The current runtime combines these strands into a single architecture:
 ## Current archival rule
 
 New runtime decisions should be recorded as dated additions. Earlier artifacts remain available as historical evidence and are not retroactively presented as if they were originally designed under the current architecture.
+
+
+## Final epoch — GAIA Geometric Singularity
+
+The Geometric Singularity is designated as GAIA's final epoch: the terminal convergence of accumulated history and independently evolving branches into one traceable architecture. This designation does not renumber the earlier chronology and is not Epoch 0 or Genesis.
+
+Convergence preserves the provenance and identity of every contributing branch. NEXUS coordinates mappings and contracts; ADAM independently verifies consequential transitions; ANIMA preserves the historical lineage. The specification is maintained in [GEOMETRIC_SINGULARITY_FINAL_EPOCH.md](GEOMETRIC_SINGULARITY_FINAL_EPOCH.md).
+
+The designation records the architectural direction. Completion remains evidence-gated and is not implied by documentation or repository connectivity.

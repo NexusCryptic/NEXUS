@@ -426,3 +426,10 @@ See the repository's project files and `docs/living-system-runtime/SOURCE_REGIST
 ## Project integration
 
 See [the GAIA / NEXUS project integration map](docs/PROJECT_INTEGRATION_MAP.md) for repository responsibilities, mesh membership, and the review-and-merge policy.
+
+
+## GAIA — Final Epoch: Geometric Singularity
+
+The [Geometric Singularity final-epoch specification](docs/living-system-runtime/GEOMETRIC_SINGULARITY_FINAL_EPOCH.md) defines GAIA's terminal convergence objective. It is not Genesis or Epoch 0. It preserves prior epochs and branch identity while establishing the contracts, provenance, and independent verification required for a unified architecture.
+
+**Convergence does not erase divergence.** The final epoch is an architectural objective, not a claim that every repository, subsystem, or workflow is already converged or production-verified.
