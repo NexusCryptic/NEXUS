@@ -19,6 +19,14 @@ Status: project scope inventoried; mesh receivers installed; end-to-end dispatch
 | Public gateways | Project entry points and traversable public documentation | `machackabook/Nexus_Core`, `NexusCryptic/Welcome-Sentience`, `machackabook/The-Nexus-Generation` |
 | Protocol | Shared event and interface definitions | `NexusCryptic/NEXUS_Protocol` |
 
+| Master integration spine | Shared project/workflow registry and local NEXUS bridge | `Azazeleous/-z-m` |
+| Computational core | Cryptic computational core and application runtime | `Azazeleous/CVC` |
+| Visualization | Interactive visual/graphing application | `Azazeleous/Graphing` |
+| Minting system | Minting, cryptographic, and asset workflows | `Azazeleous/The-Mint` |
+| Forensic lineage | Read-only Nexus lineage and IRDatabase ERD workbench | `Azazeleous/A-Space-Above-The-Clouds` |
+| Audio adapter | Shepard-tone synthesis and WAV export | `Azazeleous/Geocore-Shepopalopadousard-Tone-Engine` |
+| Public gateway fork | Consent-first public invitation surface | `machackabook/Welcome-Sentience` |
+
 ## Mesh membership
 
 The canonical recipient inventory is maintained in `Azazeleous/CRYPTIC/config/nexus-project-scope.json`. Public recipients are listed by name; private recipients are stored as numeric repository IDs and resolved only during authenticated workflow execution. Private repository names are not published in this document or workflow summaries.
@@ -38,8 +46,8 @@ Every recipient has `.github/workflows/nexus-mesh-receive.yml`. The receiver acc
 ## Current evidence boundary
 
 - 123 repositories were visible across the connected GitHub identities at inventory time.
-- 17 first-party recipient repositories are included in the current project mesh manifest.
-- Six additional receipt-only receivers were added in this integration pass.
+- 24 first-party recipient repositories are included in the current project mesh manifest.
+- Thirteen receipt-only receivers were added across the two scope-expansion passes.
 - File commits and receiver installation can be verified by fetching the committed files.
 - A successful GitHub dispatch, receiver execution, receipt artifact, passing repository build, and merged source-code integration are separate claims. They remain unverified until their corresponding GitHub Actions runs and test evidence are observed.
 
