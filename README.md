@@ -421,3 +421,8 @@ The objective is straightforward: **every major claim should eventually point to
 ## License / Provenance
 
 See the repository's project files and `docs/living-system-runtime/SOURCE_REGISTER.md` for the current publication boundary and provenance policy.
+
+
+## Project integration
+
+See [the GAIA / NEXUS project integration map](docs/PROJECT_INTEGRATION_MAP.md) for repository responsibilities, mesh membership, and the review-and-merge policy.
