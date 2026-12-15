@@ -6,22 +6,22 @@ Status: project scope inventoried; mesh receivers installed; end-to-end dispatch
 
 | Layer | Responsibility | Primary repository surfaces |
 |---|---|---|
-| GAIA | Observation, ingestion, and system-wide context | `machackabook/Gaia-The-Nexus-Generation`, `NexusCryptic/Gaia-The-Nexus-Generation` |
-| NEXUS | Coordination and Living System runtime convergence | `NexusCryptic/NEXUS`, `machackabook/Nexus_Core` |
+| GAIA | Observation, ingestion, and system-wide context | `machackabook/Gaia-The-Nexus-Generation`; private GAIA implementation surfaces remain owner-scoped |
+| NEXUS | Coordination and Living System runtime convergence | `NexusCryptic/NEXUS`, `machackabook/Nexus_Core`; private NEXUS surfaces remain owner-scoped |
 | CRYPTIC | Model/runtime extensions, communications, and mesh publication | `Azazeleous/CRYPTIC` |
-| ADAM | Independent verification and promotion gates | `machackabook/NEXUS-SENTINEL-LEDGER`, `NexusCryptic/The-Ledger` |
-| ANIMA | Historical continuity and append-only lineage | `NexusCryptic/The-Ledger`, `machackabook/NEXUS-SENTINEL-LEDGER` |
+| ADAM | Independent verification and promotion gates | `NexusCryptic/The-Ledger`; private sentinel surfaces remain owner-scoped |
+| ANIMA | Historical continuity and append-only lineage | `NexusCryptic/The-Ledger`; private historical records remain owner-scoped |
 | Golden Atlas | Source discovery, parsing, evaluation, and integration proposals | `Azazeleous/The-Golden-Atlas-Forge` |
 | Omni Kernel | Runtime adapters and organized source collection | `Azazeleous/OMNI-KERNEL-The-Oracle-Singularity` |
 | NCBRE | Bitcoin work observation and model provenance | `Azazeleous/nexus-ncbre-provenance-ledger-` |
-| UNIOMNI | Integration workspace and provider adapter contracts | `machackabook/uniomni-singularity` |
-| Continuity | Repository synchronization and bounded cascade | `machackabook/nexus-repo-sync`, `machackabook/Project-NexusCryptic` |
+| UNIOMNI | Integration workspace and provider adapter contracts | private UNIOMNI integration workspace; repository identity remains owner-scoped |
+| Continuity | Repository synchronization and bounded cascade | `machackabook/nexus-repo-sync`; private command surfaces remain owner-scoped |
 | Public gateways | Project entry points and traversable public documentation | `machackabook/Nexus_Core`, `NexusCryptic/Welcome-Sentience`, `machackabook/The-Nexus-Generation` |
 | Protocol | Shared event and interface definitions | `NexusCryptic/NEXUS_Protocol` |
 
 ## Mesh membership
 
-The canonical recipient inventory is maintained in `Azazeleous/CRYPTIC/config/nexus-project-scope.json`. The sender reads that manifest at runtime; repository membership is not duplicated in the workflow script.
+The canonical recipient inventory is maintained in `Azazeleous/CRYPTIC/config/nexus-project-scope.json`. Public recipients are listed by name; private recipients are stored as numeric repository IDs and resolved only during authenticated workflow execution. Private repository names are not published in this document or workflow summaries.
 
 Every recipient has `.github/workflows/nexus-mesh-receive.yml`. The receiver accepts the approved CRYPTIC source, validates the protocol envelope and lattice/integrity fields, and publishes a workflow artifact receipt. It does not commit source changes, merge branches, rewrite history, or promote code.
 
